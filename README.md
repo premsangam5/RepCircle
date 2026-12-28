@@ -1,16 +1,113 @@
-# React + Vite
+# RepCircle – AI Fitness Companion
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+RepCircle is an AI-powered fitness companion designed to help beginners build consistent workout habits through daily missions, progress tracking, friendly competition, and AI-generated fitness guidance.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**App:** https://rep-circle-gules.vercel.app/
 
-## React Compiler
+**Backend:** https://repcircle-api.onrender.com
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Source Code:** https://github.com/premsangam5/RepCircle
 
-## Expanding the Oxlint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Dashboard:** View fitness progress, XP, coins, streaks, and daily missions.
+- **Workout Missions:** Follow beginner-friendly workout activities.
+- **Progress Tracking:** Earn XP and rewards by completing activities.
+- **Competition:** Explore leaderboard and squad features.
+- **Rewards:** Unlock achievements and rewards.
+- **AI Fitness Companion:** Ask questions about beginner workouts, exercise techniques, recovery, and consistency.
+- **Responsive UI:** Mobile-first interface with a dark theme and lime accents.
+
+## Technology Stack
+
+**Frontend**
+- React
+- Vite
+- Tailwind CSS
+- Lucide React
+
+**Backend**
+- Node.js
+- Express.js
+- Google Gemini API
+
+**Deployment**
+- Vercel (Frontend)
+- Render (Backend)
+
+## Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/premsangam5/RepCircle.git
+cd RepCircle
+```
+
+### 2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+Create a `.env` file in the project root:
+
+```env
+VITE_API_URL=http://localhost:5000
+```
+
+### 3. Start the backend
+
+Open another terminal:
+
+```bash
+cd server
+npm install
+```
+
+Create `server/.env`:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key_here
+FRONTEND_URL=http://localhost:5173
+```
+
+Start the backend:
+
+```bash
+npm start
+```
+
+### 4. Start the frontend
+
+In the project root:
+
+```bash
+npm run dev
+```
+
+Open the local URL shown by Vite, usually:
+
+`http://localhost:5173`
+
+## Environment Variables
+
+| Variable | Purpose |
+|---|---|
+| `VITE_API_URL` | Backend API URL used by the frontend |
+| `GEMINI_API_KEY` | Google Gemini API key (backend only) |
+| `FRONTEND_URL` | Allowed frontend origin for CORS |
+
+**Security:** Never commit `.env` files or expose API keys in frontend code or GitHub.
+
+## Project Purpose
+
+RepCircle aims to make fitness more approachable for beginners by combining habit-building, gamification, community features, and AI-powered assistance in one application.
+
+## Developer
+
+**Prem Sangam**  
+B.Tech – Electronics and Communication Engineering  
+GitHub: https://github.com/premsangam5
