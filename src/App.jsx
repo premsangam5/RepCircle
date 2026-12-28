@@ -700,7 +700,7 @@ function App() {
       case "squad": return <SquadScreen />;
       case "rewards": return <RewardsScreen />;
       case "profile": return <ProfileScreen />;
-      case "ai": return <AIScreen />;
+      case "ai": return AIScreen();
       default: return <HomeScreen />;
     }
   };
